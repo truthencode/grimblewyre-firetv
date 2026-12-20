@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "starlight-pydocs": "^0.5.1"
+  }
+}

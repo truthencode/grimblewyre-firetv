@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "starlight-pydocs": {
+      "commit": "dd90cb5f382af06da7b99d2d89a0456e4b5d63ac",
+      "computedHash": "0b7dcb649b3a354ae6819be6dbc844524b0e1ffb9f73903f0588e55555c7b5a3",
+      "skillPath": "skills/starlight-pydocs/SKILL.md",
+      "source": "ewels/starlight-pydocs",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
