@@ -1,6 +1,6 @@
 {
   "sonarlint.connectedMode.project": {
-    "connectionId": "truthencode",
+    "connectionId": "truthencode-one",
     "projectKey": "truthencode_grimblewyre-firetv"
   }
 }
