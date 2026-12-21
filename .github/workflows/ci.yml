@@ -95,6 +95,7 @@ jobs:
             -Dsonar.organization=truthencode-one
             -Dsonar.projectKey=truthencode_grimblewyre-firetv
             -Dsonar.region=US
+            -Dsonar.python.coverage.reportPaths=coverage.xml
 
   lock-drift:
     runs-on: ubuntu-latest
