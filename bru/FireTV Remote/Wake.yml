@@ -1,0 +1,15 @@
+info:
+  name: Wake
+  type: http
+
+http:
+  method: POST
+  url: http://10.0.1.82:8009/apps/FireTVRemote
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

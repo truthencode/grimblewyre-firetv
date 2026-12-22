@@ -1,0 +1,34 @@
+opencollection: 1.0.0
+
+info:
+  name: FireTV Remote
+config:
+  proxy:
+    inherit: true
+    config:
+      protocol: http
+      hostname: ""
+      port: ""
+      auth:
+        username: ""
+        password: ""
+      bypassProxy: ""
+
+request:
+  headers:
+    - name: X-Api-Key
+      value: "0987654321"
+    - name: User-Agent
+      value: okhttp/4.10.0
+    - name: Content-Type
+      value: application/json
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git
+    presets:
+      request:
+        type: http
+        url: https://10.0.1.82:8080

@@ -1,0 +1,4 @@
+name: DreFire
+variables:
+  - name: baseIp
+    value: 10.0.1.82
